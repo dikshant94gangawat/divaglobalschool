@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diva Global School - Excellence in Education (Play Group to Class 8th)</title>
+    <meta name="description" content="Diva Global School, Jaipur - CBSE English Medium Day Boarding School from Play Group to Class 8th with modern facilities.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Fredoka+One:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Google Maps API -->
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap&libraries=places"></script>
+    <!-- Marked.js for markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="school-logo">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h2>Diva Global School</h2>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo animate__animated animate__fadeInLeft">
+                    <img src="images/banner.jpg" alt="Diva Global School Logo" class="logo-image">
+                    <span class="logo-text">Diva Global School</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#academics" class="nav-link">Academics</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li><a href="#sports" class="nav-link">Sports</a></li>
+                    <li><a href="#admissions" class="nav-link">Admissions</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Full Banner -->
+    <section id="home" class="hero">
+        <div class="hero-banner">
+            <img src="images/school.jpg" alt="Diva Global School Banner - Admission Open 2025-2026" class="banner-image" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-bg');">
+            <div class="banner-overlay"></div>
+        </div>
+        
+        <div class="hero-content animate__animated animate__fadeInUp">
+            <div class="announcement-badge">
+                <i class="fas fa-bell"></i>
+                <span>Admission Open 2025-2026</span>
+            </div>
+            <h1 class="hero-title">Welcome to <span class="highlight">Diva Global School</span></h1>
+            <p class="hero-subtitle">English Medium CBSE Day Boarding School</p>
+            <p class="hero-description">Nurturing Young Minds from Play Group to Class 8th in Jaipur with Excellence & Values</p>
+            <div class="hero-buttons">
+                <a href="#admissions" class="btn btn-primary">
+                    <i class="fas fa-user-plus"></i>
+                    Apply Now
+                </a>
+                <a href="tel:+917426942788" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i>
+                    Call Us
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-stats animate__animated animate__fadeInUp animate__delay-1s">
+            <div class="stat">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>200+</h3>
+                <p>Students</p>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3>30+</h3>
+                <p>Qualified Teachers</p>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3>8+</h3>
+                <p>Years of Excellence</p>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>100%</h3>
+                <p>Success Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2>About Diva Global School</h2>
+                <p>Building Tomorrow's Leaders Today</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text animate__animated animate__fadeInLeft">
+                    <h3>Our Mission</h3>
+                    <p>At Diva Global School, we are committed to providing holistic education through English Medium CBSE curriculum. We nurture young minds from Play Group to Class 8th in our Day Boarding facility, preparing them for a bright future.</p>
+                    
+                    <h3>Our Vision</h3>
+                    <p>To be the leading educational institution in Jaipur, creating responsible global citizens who are academically strong, morally upright, and socially conscious.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-certificate"></i>
+                            <span>CBSE Affiliated</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <span>Day Boarding</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-globe"></i>
+                            <span>English Medium</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Values-Based Learning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate__animated animate__fadeInRight">
+                    <div class="image-placeholder modern-card">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <p>Quality Teaching</p>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="academics">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2>Academic Programs</h2>
+                <p>Comprehensive Education from Play Group to Class 8th</p>
+            </div>
+            <div class="grade-levels">
+                <div class="grade-card animate__animated animate__fadeInUp">
+                    <div class="grade-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Play Group & Nursery</h3>
+                    <p>Foundational learning through play-based activities and creative expression.</p>
+                    <ul>
+                        <li>Creative Arts & Crafts</li>
+                        <li>Basic Numeracy</li>
+                        <li>Language Development</li>
+                        <li>Social Skills</li>
+                    </ul>
+                    <div class="card-sparkle"></div>
+                </div>
+                <div class="grade-card animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="grade-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Classes 1st - 5th</h3>
+                    <p>Primary education focusing on core subjects and personality development.</p>
+                    <ul>
+                        <li>English & Hindi</li>
+                        <li>Mathematics</li>
+                        <li>Environmental Studies</li>
+                        <li>Computer Science</li>
+                        <li>Physical Education</li>
+                    </ul>
+                    <div class="card-sparkle"></div>
+                </div>
+                <div class="grade-card animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="grade-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Classes 6th - 8th</h3>
+                    <p>Middle school education preparing students for higher academic challenges.</p>
+                    <ul>
+                        <li>Advanced Mathematics</li>
+                        <li>Science (Physics, Chemistry, Biology)</li>
+                        <li>Social Studies</li>
+                        <li>Sanskrit</li>
+                        <li>Life Skills</li>
+                    </ul>
+                    <div class="card-sparkle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2>World-Class Facilities</h2>
+                <p>Creating an Environment for Holistic Development</p>
+            </div>
+            <div class="facilities-grid">
+                <div class="facility-card animate__animated animate__fadeInUp">
+                    <div class="facility-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Science Laboratory</h3>
+                    <p>Well-equipped labs for hands-on scientific learning and experimentation.</p>
+                    <div class="facility-hover-effect"></div>
+                </div>
+                <div class="facility-card animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="facility-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Computer Lab</h3>
+                    <p>Modern computer lab with latest technology for digital literacy.</p>
+                    <div class="facility-hover-effect"></div>
+                </div>
+                <div class="facility-card animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="facility-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Library</h3>
+                    <p>Extensive collection of books in Hindi and English to promote reading habits.</p>
+                    <div class="facility-hover-effect"></div>
+                </div>
+                <div class="facility-card animate__animated animate__fadeInUp">
+                    <div class="facility-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Sports Ground</h3>
+                    <p>Spacious playground for various sports and physical activities.</p>
+                    <div class="facility-hover-effect"></div>
+                </div>
+                <div class="facility-card animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="facility-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Art & Craft Room</h3>
+                    <p>Dedicated space for creative arts, crafts, and cultural activities.</p>
+                    <div class="facility-hover-effect"></div>
+                </div>
+                <div class="facility-card animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="facility-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Transportation</h3>
+                    <p>Safe and reliable school bus service covering major areas of Jaipur.</p>
+                    <div class="facility-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Activities Section -->
+    <section id="sports" class="sports">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2>Sports & Physical Activities</h2>
+                <p>Building Strong Bodies and Character Through Sports</p>
+            </div>
+            
+            <!-- Sports Hero Banner -->
+            <div class="sports-hero animate__animated animate__fadeInUp">
+                <div class="sports-hero-content">
+                    <h3>🏃‍♀️ Where Champions Are Made! 🏆</h3>
+                    <p>At Diva Global School, we believe in the holistic development of our students. Our comprehensive sports program helps children develop teamwork, discipline, confidence, and a healthy lifestyle.</p>
+                </div>
+                <div class="sports-hero-image">
+                    <img src="images/sports/indian-children-playing.jpg" alt="Happy Indian children enjoying various sports activities at Diva Global School" class="hero-sports-img" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-sports');">
+                </div>
+            </div>
+
+            <!-- Main Sports Activities -->
+            <div class="sports-grid">
+                <!-- Swimming -->
+                <div class="sport-card animate__animated animate__fadeInUp">
+                    <div class="sport-image">
+                        <img src="images/sports/indian-children-swimming.jpg" alt="Indian children learning swimming in a safe, supervised pool environment" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-swimming');">
+                        <div class="sport-overlay">
+                            <div class="sport-icon">
+                                <i class="fas fa-swimmer"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sport-content">
+                        <h3>🏊‍♀️ Swimming</h3>
+                        <div class="sport-features">
+                            <span class="feature-tag">Water Safety</span>
+                            <span class="feature-tag">Full Body Workout</span>
+                            <span class="feature-tag">Confidence Building</span>
+                        </div>
+                        <p>Our swimming program teaches water safety and swimming techniques in a safe, supervised environment. Children learn different swimming strokes while building confidence and physical strength.</p>
+                        <div class="sport-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-heart"></i>
+                                <span>Cardiovascular Health</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Water Safety Skills</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badminton -->
+                <div class="sport-card animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="sport-image">
+                        <img src="images/sports/indian-children-badminton.jpg" alt="Indian children playing badminton, learning racquet skills and court strategy" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-badminton');">
+                        <div class="sport-overlay">
+                            <div class="sport-icon">
+                                <i class="fas fa-table-tennis"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sport-content">
+                        <h3>🏸 Badminton</h3>
+                        <div class="sport-features">
+                            <span class="feature-tag">Hand-Eye Coordination</span>
+                            <span class="feature-tag">Agility Training</span>
+                            <span class="feature-tag">Strategic Thinking</span>
+                        </div>
+                        <p>Badminton training focuses on developing hand-eye coordination, agility, and strategic thinking. Our indoor courts provide the perfect environment for learning this exciting racquet sport.</p>
+                        <div class="sport-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-eye"></i>
+                                <span>Improved Reflexes</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-brain"></i>
+                                <span>Strategic Thinking</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skating -->
+                <div class="sport-card animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="sport-image">
+                        <img src="images/sports/indian-children-skating.jpg" alt="Indian children roller skating, developing balance and coordination skills" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-skating');">
+                        <div class="sport-overlay">
+                            <div class="sport-icon">
+                                <i class="fas fa-skating"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sport-content">
+                        <h3>⛸️ Skating</h3>
+                        <div class="sport-features">
+                            <span class="feature-tag">Balance & Coordination</span>
+                            <span class="feature-tag">Core Strength</span>
+                            <span class="feature-tag">Fun Fitness</span>
+                        </div>
+                        <p>Skating classes help children develop excellent balance, coordination, and core strength while having tons of fun. Our safe skating area ensures a secure learning environment.</p>
+                        <div class="sport-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-balance-scale"></i>
+                                <span>Perfect Balance</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-laugh"></i>
+                                <span>Joyful Exercise</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Karate -->
+                <div class="sport-card animate__animated animate__fadeInUp animate__delay-3s">
+                    <div class="sport-image">
+                        <img src="images/sports/indian-children-karate.jpg" alt="Indian children practicing karate, learning discipline and self-defense techniques" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-karate');">
+                        <div class="sport-overlay">
+                            <div class="sport-icon">
+                                <i class="fas fa-fist-raised"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sport-content">
+                        <h3>🥋 Karate</h3>
+                        <div class="sport-features">
+                            <span class="feature-tag">Self-Defense</span>
+                            <span class="feature-tag">Discipline</span>
+                            <span class="feature-tag">Mental Focus</span>
+                        </div>
+                        <p>Karate training instills discipline, respect, and self-confidence while teaching valuable self-defense skills. Our qualified instructors focus on character development alongside physical techniques.</p>
+                        <div class="sport-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Self-Discipline</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-medal"></i>
+                                <span>Character Building</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Sports & Activities -->
+            <div class="additional-sports animate__animated animate__fadeInUp">
+                <h3>Other Sports & Activities</h3>
+                <div class="mini-sports-grid">
+                    <div class="mini-sport-card">
+                        <div class="mini-sport-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h4>Football</h4>
+                        <p>Team sport for developing coordination and teamwork</p>
+                    </div>
+                    <div class="mini-sport-card">
+                        <div class="mini-sport-icon">
+                            <i class="fas fa-basketball-ball"></i>
+                        </div>
+                        <h4>Basketball</h4>
+                        <p>Building height and improving jumping abilities</p>
+                    </div>
+                    <div class="mini-sport-card">
+                        <div class="mini-sport-icon">
+                            <i class="fas fa-table-tennis"></i>
+                        </div>
+                        <h4>Table Tennis</h4>
+                        <p>Quick reflexes and hand-eye coordination</p>
+                    </div>
+                    <div class="mini-sport-card">
+                        <div class="mini-sport-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h4>Athletics</h4>
+                        <p>Track and field events for overall fitness</p>
+                    </div>
+                    <div class="mini-sport-card">
+                        <div class="mini-sport-icon">
+                            <i class="fas fa-chess"></i>
+                        </div>
+                        <h4>Chess</h4>
+                        <p>Mental sports for strategic thinking development</p>
+                    </div>
+                    <div class="mini-sport-card">
+                        <div class="mini-sport-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h4>Dance</h4>
+                        <p>Cultural expression and physical fitness</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sports Benefits Section -->
+            <div class="sports-benefits-section animate__animated animate__fadeInUp">
+                <div class="benefits-content">
+                    <div class="benefits-text">
+                        <h3>🌟 Why Sports Matter at Diva Global School</h3>
+                        <div class="benefit-list">
+                            <div class="benefit-point">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Physical Health</h4>
+                                    <p>Regular sports activities promote cardiovascular health, muscle development, and overall fitness</p>
+                                </div>
+                            </div>
+                            <div class="benefit-point">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Social Skills</h4>
+                                    <p>Team sports teach cooperation, communication, and friendship building</p>
+                                </div>
+                            </div>
+                            <div class="benefit-point">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Mental Development</h4>
+                                    <p>Sports enhance concentration, decision-making, and stress management skills</p>
+                                </div>
+                            </div>
+                            <div class="benefit-point">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Character Building</h4>
+                                    <p>Learning sportsmanship, perseverance, and healthy competition values</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="benefits-image">
+                        <img src="images/sports/indian-children-team-sports.jpg" alt="Happy Indian children celebrating together after a team sports activity, showing joy and camaraderie" class="benefits-img" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-team-sports');">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sports Schedule -->
+            <div class="sports-schedule animate__animated animate__fadeInUp">
+                <h3>Weekly Sports Schedule</h3>
+                <div class="schedule-grid">
+                    <div class="schedule-day">
+                        <h4>Monday</h4>
+                        <div class="schedule-activity">
+                            <i class="fas fa-swimmer"></i>
+                            <span>Swimming (Morning)</span>
+                        </div>
+                        <div class="schedule-activity">
+                            <i class="fas fa-futbol"></i>
+                            <span>Football (Evening)</span>
+                        </div>
+                    </div>
+                    <div class="schedule-day">
+                        <h4>Tuesday</h4>
+                        <div class="schedule-activity">
+                            <i class="fas fa-fist-raised"></i>
+                            <span>Karate (Morning)</span>
+                        </div>
+                        <div class="schedule-activity">
+                            <i class="fas fa-table-tennis"></i>
+                            <span>Table Tennis (Evening)</span>
+                        </div>
+                    </div>
+                    <div class="schedule-day">
+                        <h4>Wednesday</h4>
+                        <div class="schedule-activity">
+                            <i class="fas fa-table-tennis"></i>
+                            <span>Badminton (Morning)</span>
+                        </div>
+                        <div class="schedule-activity">
+                            <i class="fas fa-basketball-ball"></i>
+                            <span>Basketball (Evening)</span>
+                        </div>
+                    </div>
+                    <div class="schedule-day">
+                        <h4>Thursday</h4>
+                        <div class="schedule-activity">
+                            <i class="fas fa-skating"></i>
+                            <span>Skating (Morning)</span>
+                        </div>
+                        <div class="schedule-activity">
+                            <i class="fas fa-chess"></i>
+                            <span>Chess Club (Evening)</span>
+                        </div>
+                    </div>
+                    <div class="schedule-day">
+                        <h4>Friday</h4>
+                        <div class="schedule-activity">
+                            <i class="fas fa-running"></i>
+                            <span>Athletics (Morning)</span>
+                        </div>
+                        <div class="schedule-activity">
+                            <i class="fas fa-music"></i>
+                            <span>Dance (Evening)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section id="admissions" class="admissions">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2>Admissions Open 2025-2026</h2>
+                <p>Join Our School Family</p>
+            </div>
+            <div class="admissions-content">
+                <div class="admission-info animate__animated animate__fadeInLeft">
+                    <h3>Admission Process</h3>
+                    <ol>
+                        <li>Fill out the application form</li>
+                        <li>Submit required documents</li>
+                        <li>Attend parent-child interaction</li>
+                        <li>Complete admission formalities</li>
+                    </ol>
+                    
+                    <h3>Required Documents</h3>
+                    <ul>
+                        <li>Birth Certificate</li>
+                        <li>Transfer Certificate (if applicable)</li>
+                        <li>Previous Academic Records</li>
+                        <li>Passport Size Photographs</li>
+                        <li>Address Proof</li>
+                    </ul>
+                    
+                    <div class="admission-dates">
+                        <h3>Important Dates</h3>
+                        <p><strong>Application Start:</strong> January 15, 2025</p>
+                        <p><strong>Last Date:</strong> March 31, 2025</p>
+                        <p><strong>Admission Result:</strong> April 15, 2025</p>
+                    </div>
+                </div>
+                <div class="admission-form animate__animated animate__fadeInRight">
+                    <h3>Quick Inquiry</h3>
+                    <form id="inquiryForm">
+                        <div class="form-group">
+                            <input type="text" name="student_name" placeholder="Student's Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="parent_name" placeholder="Parent's Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="from_email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="class_interested" required>
+                                <option value="">Select Class</option>
+                                <option value="Play Group">Play Group</option>
+                                <option value="Nursery">Nursery</option>
+                                <option value="Class 1st">Class 1st</option>
+                                <option value="Class 2nd">Class 2nd</option>
+                                <option value="Class 3rd">Class 3rd</option>
+                                <option value="Class 4th">Class 4th</option>
+                                <option value="Class 5th">Class 5th</option>
+                                <option value="Class 6th">Class 6th</option>
+                                <option value="Class 7th">Class 7th</option>
+                                <option value="Class 8th">Class 8th</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2>Contact Us</h2>
+                <p>Get in Touch with Diva Global School</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item animate__animated animate__fadeInLeft">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>Niwaru Link Road, Balaji Vihar 37,<br>
+                            Govindpura, Jaipur,<br>
+                            Rajasthan 302044</p>
+                        </div>
+                    </div>
+                    <div class="contact-item animate__animated animate__fadeInLeft animate__delay-1s">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p><a href="tel:+917426942788">+91 74269 42788</a></p>
+                            <p><a href="tel:+919772277531">+91 97722 77531</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item animate__animated animate__fadeInLeft animate__delay-2s">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@divaglobalschool.com">info@divaglobalschool.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item animate__animated animate__fadeInLeft animate__delay-3s">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>School Hours</h3>
+                            <p>Monday - Friday: 8:00 AM - 2:00 PM<br>
+                            Saturday: 9:00 AM - 12:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map animate__animated animate__fadeInRight">
+                    <div class="map-container">
+                        <div id="schoolMap" class="google-map">
+                            <!-- Map will load here -->
+                            <div class="map-loading">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p>Loading School Location...</p>
+                                <small>Niwaru Link Road, Balaji Vihar 37, Govindpura, Jaipur</small>
+                            </div>
+                        </div>
+                        <div class="map-controls">
+                            <button onclick="openInGoogleMaps()" class="map-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                Open in Google Maps
+                            </button>
+                            <button onclick="getDirections()" class="map-btn">
+                                <i class="fas fa-route"></i>
+                                Get Directions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/banner.jpg" alt="Diva Global School Logo" class="footer-logo-image">
+                        <span>Diva Global School</span>
+                    </div>
+                    <p>Nurturing young minds with excellence and values for a brighter tomorrow.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#academics">Academics</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#sports">Sports</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Classes</h3>
+                    <ul>
+                        <li><a href="#academics">Play Group</a></li>
+                        <li><a href="#academics">Nursery</a></li>
+                        <li><a href="#academics">Classes 1st - 8th</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 74269 42788</li>
+                        <li><i class="fas fa-phone"></i> +91 97722 77531</li>
+                        <li><i class="fas fa-envelope"></i> info@divaglobalschool.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Govindpura, Jaipur</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Diva Global School. All rights reserved. | Designed with ❤️ for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AI Learning Assistant -->
+    <div id="aiChatWidget" class="ai-chat-widget">
+        <div class="chat-trigger" id="chatTrigger">
+            <div class="ai-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chat-notification" id="chatNotification">
+                <span>Hi! I'm Divi, your AI learning buddy! 🤖✨</span>
+            </div>
+        </div>
+        
+        <div class="chat-container" id="chatContainer">
+            <div class="chat-header">
+                <div class="ai-info">
+                    <div class="ai-avatar-large">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="ai-details">
+                        <h3>Divi AI Assistant</h3>
+                        <p>Your friendly learning companion 🌟</p>
+                    </div>
+                </div>
+                <div class="chat-controls">
+                    <button class="chat-minimize" id="chatMinimize" title="Minimize Chat">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                    <button class="chat-fullscreen" id="chatFullscreen" title="Fullscreen Mode">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="chat-close" id="chatClose" title="Close Chat">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <div class="message ai-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm Divi, your AI learning assistant! 🎓</p>
+                        <p>I can help you with:</p>
+                        <ul>
+                            <li>📚 Learning and homework questions</li>
+                            <li>🧮 Math problems and explanations</li>
+                            <li>📖 Reading comprehension help</li>
+                            <li>🔬 Science facts and experiments</li>
+                            <li>🏫 Information about our school</li>
+                        </ul>
+                        <p>What would you like to learn about today? 😊</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quick-actions">
+                <button class="quick-btn" onclick="sendQuickMessage('Help me with math')">
+                    <i class="fas fa-calculator"></i> Math Help
+                </button>
+                <button class="quick-btn" onclick="sendQuickMessage('Tell me a fun science fact')">
+                    <i class="fas fa-flask"></i> Science Facts
+                </button>
+                <button class="quick-btn" onclick="sendQuickMessage('Help me read better')">
+                    <i class="fas fa-book-open"></i> Reading Help
+                </button>
+            </div>
+            
+            <div class="chat-input-area">
+                <div class="chat-input-container">
+                    <input type="text" id="chatInput" placeholder="Ask me anything about learning! 🤔" maxlength="500">
+                    <button id="sendMessage" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="input-suggestions" id="inputSuggestions">
+                    <button onclick="sendQuickMessage('What is 25 + 17?')">What is 25 + 17?</button>
+                    <button onclick="sendQuickMessage('How do plants grow?')">How do plants grow?</button>
+                    <button onclick="sendQuickMessage('Tell me about our school')">About our school</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
